@@ -49,6 +49,7 @@
 | unitree_rl_gym                | 宇树科技 (Unitree)     | [GitHub](https://github.com/unitreerobotics/unitree_rl_gym)   | 宇树科技四足/人形机器人强化学习训练框架，基于Isaac Gym。      |
 | unitree_rl_lab                | 宇树科技 (Unitree)     | [IsaacLab](https://github.com/unitreerobotics/unitree_rl_lab) \| [MuJoCo](https://github.com/unitreerobotics/unitree_rl_mjlab) | 宇树科技机器人强化学习实现，分别基于Isaac Lab和MuJoCo。      |
 | Humanoid-Gym                   | 多校联合 (RoboterAX等)    | [GitHub](https://github.com/roboterax/humanoid-gym)              | 基于Isaac Gym的人形机器人强化学习训练框架，支持零样本迁移至真实机器人。 |
+| UFO                            | 萝卜派对 (RoboParty)     | [GitHub](https://github.com/Roboparty/UFO) | 基于mjlab的人形机器人无监督强化学习框架，支持Unitree G1和RoboParty RP1.3，以及动作跟踪、奖励与目标推理；G1策略已进行实机测试。 |
 | Dreamwaq轮足机器人强化学习库   | yusongmin1 (哈尔滨工程大学) | [GitHub](https://github.com/yusongmin1/Dreamwaq)                | 面向轮足机器人的强化学习框架，复现DreamWaQ系列的CVAE隐式地形估计算法并支持视觉-本体感知融合，基于Isaac Gym训练、MuJoCo Sim2Sim验证，已在山猫M20轮足机器人实机部署，另含Go2倒立/后腿站立任务。（原始方法见KAIST的[DreamWaQ](https://arxiv.org/abs/2301.10602)，ICRA 2023；其改进版[DreamWaQ++](https://dreamwaqpp.github.io/)发表于T-RO 2026，暂未开源。） |
 | DeepMimic                      | Xue Bin Peng (UC Berkeley) | [GitHub](https://github.com/xbpeng/DeepMimic)                 | 基于深度强化学习的物理角色动作模仿框架（SIGGRAPH 2018），通过参考动作跟踪奖励学习高动态技能，是后续人形机器人动作跟踪方法的奠基工作。 |
 | BeyondMimic                    | UC Berkeley Hybrid Robotics | [训练](https://github.com/HybridRobotics/whole_body_tracking) \| [部署](https://github.com/HybridRobotics/motion_tracking_controller) | 人形机器人全身动作跟踪框架，基于Isaac Lab训练LAFAN1等高动态动作并零调参Sim2Real部署至Unitree G1，结合引导扩散模型实现测试时可控的多任务控制。 |
@@ -96,6 +97,8 @@
 | VINS-Fusion                   | 香港科技大学            | [GitHub](https://github.com/HKUST-Aerial-Robotics/VINS-Fusion) | 基于优化的多传感器状态估计器，支持单/双目相机+IMU融合。       |
 | LIO-SAM                       | TixiaoShan             | [GitHub](https://github.com/TixiaoShan/LIO-SAM)              | 紧耦合激光惯性里程计（通过平滑和建图），被广泛引用的LiDAR SLAM方案。 |
 | FAST_LIO                      | 港大MARS实验室          | [GitHub](https://github.com/hku-mars/FAST_LIO)               | 计算高效且鲁棒的LiDAR惯性里程计，港大MARS实验室代表作。      |
+| Point-LIO                     | 港大MARS实验室          | [GitHub](https://github.com/hku-mars/Point-LIO)              | 高带宽激光惯性里程计，面向剧烈运动和振动场景，支持高频位姿输出与建图。 |
+| LTA-OM                        | 港大MARS实验室          | [GitHub](https://github.com/hku-mars/LTAOM)                  | 激光惯性里程计与建图系统，结合回环检测、回环优化和长期关联，支持多次建图会话。 |
 | FAST-LIVO2                    | 港大MARS实验室          | [GitHub](https://github.com/hku-mars/FAST-LIVO2)             | 快速、直接的LiDAR-惯性-视觉里程计，多传感器紧耦合方案。      |
 | R3LIVE                        | 港大MARS实验室          | [GitHub](https://github.com/hku-mars/r3live)                 | 鲁棒、实时的RGB彩色LiDAR-惯性-视觉紧耦合状态估计与建图。    |
 | 小觅双目相机系列               | 小觅智能 (MYNTAI)      | [GitHub](https://github.com/slightech/MYNT-EYE-S-SDK)          | 小觅双目相机系列，提供完整的SLAM和视觉算法解决方案。       |
@@ -329,7 +332,7 @@
 
 ---
 
-本项目由 [云飞机器人实验室](https://yfrobotics.github.io/) 长期维护与更新。最后更新时间： 2026年11月12日
+本项目由 [云飞机器人实验室](https://yfrobotics.github.io/) 长期维护与更新。最后更新时间： 2026年12月1日
 
 ## Star History
 
