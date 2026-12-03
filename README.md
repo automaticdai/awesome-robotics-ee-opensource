@@ -136,6 +136,7 @@
 | 基于Jetson的实时目标检测与追踪 | 云飞机器人实验室        | [GitHub](https://github.com/automaticdai/nvidia-jetson-object-detection) | 基于NVIDIA Jetson (Orin/Nano/Thor) 与PyTorch的实时目标检测与追踪项目，是树莓派目标识别项目的GPU加速版本。 |
 | RoboWiki (云飞机器人中文百科) | 云飞机器人实验室        | [GitHub](https://github.com/yfrobotics/robowiki)             | 机器人领域的维基百科（公共知识编辑）。                       |
 | Awesome-Robotics-Foundation-Models | robotics-survey    | [GitHub](https://github.com/robotics-survey/Awesome-Robotics-Foundation-Models) | 机器人基础模型研究论文和项目汇总，包括RT-1、RT-2、OpenVLA等。 |
+| Awesome Embodied AI            | BotsTest (fendouai)     | [GitHub](https://github.com/fendouai/awesome-embodied-ai) | 中英双语的具身智能与机器人资源索引，涵盖机器人学习工具、数据集、基准与硬件参考。 |
 | awesome-3dcv-papers-daily     | 3D视觉工坊              | [GitHub](https://github.com/qxiaofan/awesome-3dcv-papers-daily) | 主要记录计算机视觉、VSLAM、点云、结构光、机械臂抓取、三维重建、深度学习、自动驾驶等前沿paper与文章。 |
 
 ## 2. 嵌入式系统项目 | Embedded System
